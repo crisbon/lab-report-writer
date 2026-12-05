@@ -6,7 +6,7 @@ Liberates your hands and soul from Physics Lab.
 
 ## Install
 
-Copy the `.md` file to your agent skill directory.
+Copy `SKILL.md` and `references\` to your agent skill directory.
 
 Create a directory for Physics Lab reports. Copy `main.tex` and `appendix.tex` into the lab report root directory.
 
