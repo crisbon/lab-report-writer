@@ -55,4 +55,4 @@ Feel free to open issues or submit PRs.
 
 ## License
 
-0BSD (C) anon
+[0BSD](LICENSE) (C) anon
