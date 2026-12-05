@@ -8,7 +8,7 @@ Liberates your hands and soul from Physics Lab.
 
 Create a directory for Physics Lab reports. Copy [`main.tex`](main.tex) and [`appendix.tex`](appendix.tex) into it.
 
-Create `lab-report-writer\` subdirectory to store the skill. Copy [`SKILL.md`](SKILL.md) and [`references\`](references\) into it.
+Create `lab-report-writer/` subdirectory to store the skill. Copy [`SKILL.md`](SKILL.md) and [`references/`](references/) into it.
 
 Modify [`main.tex`](main.tex). Replace course name, lab number, lab name, author name, and author ID.
 
@@ -27,7 +27,7 @@ Install LaTeX, LuaTeX, and latexmk. The following packages are also required:
 
 ## Usage
 
-Under the lab report root directory create `labX\` subdirectory, where `X` is the number of the lab. Place your datasheet pdf in the `labX\` subdirectory as `datasheet.pdf`. Update the lab number and name in [`main.tex`](main.tex).
+Under the lab report root directory create `labX/` subdirectory, where `X` is the number of the lab. Place your datasheet pdf in the `labX/` subdirectory as `datasheet.pdf`. Update the lab number and name in [`main.tex`](main.tex).
 
 In your agent, create a session with the lab report root directory as the project path. Prompt `Use lab-report-writer skill to write the report for lab X.`. The agent will then extract the experiment data from the datasheet into `datasheet.md`.
 
