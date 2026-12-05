@@ -14,7 +14,7 @@ Modify `main.tex`. Replace course name, lab number, lab name, author name, and a
 
 ### Dependencies
 
-Install LaTeX and LuaTeX. The following packages are also required:
+Install LaTeX, LuaTeX, and latexmk. The following packages are also required:
 
 ```LaTeX
 \usepackage{amsmath, amsthm, amssymb, bm, graphicx, hyperref, mathrsfs,color}
